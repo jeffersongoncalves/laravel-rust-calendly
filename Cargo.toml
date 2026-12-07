@@ -1,0 +1,16 @@
+[package]
+name = "laravel-rust-calendly"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Calendly API v2 client for Laravel for Rust: event types, scheduled events and invitees, cancellations, availability, busy times, webhooks and organization members"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-calendly"
+keywords = ["laravel", "calendly", "scheduling", "calendar", "api-client"]
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false }
+serde_json = "1"
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
