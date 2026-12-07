@@ -2,6 +2,10 @@
 
 # Laravel Rust Calendly
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-calendly?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-calendly/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-calendly/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-calendly/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-calendly?style=flat-square)](LICENSE.md)
+
 [Calendly API v2](https://developer.calendly.com/api-docs) client for [Laravel for Rust](https://laravel.com/rust): current user, event types, scheduled events and invitees, cancellations, available and busy times, webhook subscriptions and organization members.
 
 Rust port of [jeffersongoncalves/laravel-calendly](https://github.com/jeffersongoncalves/laravel-calendly). The PHP package logs and returns `null` on failure; here a failed call is an `Err` carrying Calendly's status and message.
