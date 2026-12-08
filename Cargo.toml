@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-calendly"
+name = "jeffersongoncalves-laravel-rust-calendly"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Calendly API v2 client for Laravel for Rust: event types, schedul
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-calendly"
 keywords = ["laravel", "calendly", "scheduling", "calendar", "api-client"]
+
+[lib]
+name = "laravel_rust_calendly"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }

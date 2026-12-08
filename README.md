@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-calendly](https://github.com/jeffersong
 
 ```toml
 [dependencies]
-laravel-rust-calendly = "0.1"
+jeffersongoncalves-laravel-rust-calendly = "0.1"
 ```
 
 ```rust
